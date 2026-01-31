@@ -1,0 +1,18 @@
+Jarvis/
+├─ main.py               # Entry point, CLI loop
+├─ requirements.txt      # Dependencies
+├─ .venv/                # Virtual environment (optional, افعلها بنفسك)
+├─ /core
+│   ├─ brain.py          # LLM + regex intent parser skeleton  (done)
+│   ├─ rules.py          # regex / keyword rules fallback (done)
+│   └─ executor_registry.py           # helpers (done)
+├─ /intents
+│   ├─ project.py        # create/open projects dummy executor
+│   ├─ apps.py           # open apps
+│   ├─ reminders.py      # reminders skeleton
+│   └─ system.py         # shutdown/restart/info skeleton
+├─ /voice
+│   └─ tts.py            # ElevenLabs TTS interface skeleton
+└─ /ui
+    └─ cli_ui.py         # simple CLI interface (can upgrade to textual / Tauri later)
+____________________________

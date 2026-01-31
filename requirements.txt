@@ -1,0 +1,17 @@
+# Jarvis Virtual Assistant - Complete Dependencies
+
+# Messaging Automation
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Future: Voice Support (uncomment when ready)
+# elevenlabs>=0.2.0
+# openai-whisper>=20230314
+# pyaudio>=0.2.13
+
+# Optional
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Windows Notifications (for alarms)
+win10toast>=0.9
